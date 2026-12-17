@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Original, offline vector mark: five staff lines and a beamed pair. -->
+    <path android:fillColor="@android:color/transparent"
+        android:strokeColor="#A0E4E2" android:strokeWidth="1.8"
+        android:pathData="M19,38 L89,38 M19,46 L89,46 M19,54 L89,54 M19,62 L89,62 M19,70 L89,70" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M35,67 C35,63 41,61 45,62 C50,63 50,68 46,70 C41,73 35,71 35,67 Z
+                          M60,59 C60,55 66,53 70,54 C75,55 75,60 71,62 C66,65 60,63 60,59 Z
+                          M47,36 L51,36 L51,66 L47,67 Z
+                          M72,29 L76,29 L76,58 L72,59 Z
+                          M47,36 L76,29 L76,37 L47,44 Z" />
+</vector>

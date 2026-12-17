@@ -1,0 +1,28 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.DS_Store
+*.hprof
+*.apk
+*.aab
+*.keystore
+*.jks
+
+.local_validation/
+
+# Neither production nor private test signing material may be committed.
+release-signing/
+app/dev-signing/*.p12
+*.p12
+*.pem
+*.key
+
+# Non-source distribution archives and internal iteration notes
+*.zip
+/EVIDENCIAS_*.md
+/CONTINUAR.md
+/PROJECT_STATE.md
+/HISTORIAL_DESARROLLO.md
+/INICIO_OTRO_CHAT.txt

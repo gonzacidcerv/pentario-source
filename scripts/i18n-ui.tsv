@@ -1,0 +1,274 @@
+Acerca de	About	À propos	Über	Informazioni	Sobre
+Instrucciones	Instructions	Instructions	Anleitung	Istruzioni	Instruções
+Tus composiciones	Your compositions	Vos compositions	Deine Kompositionen	Le tue composizioni	As suas composições
+Documentos guardados únicamente en este dispositivo	Scores saved only on this device	Partitions enregistrées uniquement sur cet appareil	Partituren nur auf diesem Gerät gespeichert	Spartiti salvati solo su questo dispositivo	Partituras guardadas apenas neste dispositivo
++  Nueva partitura	+  New score	+  Nouvelle partition	+  Neue Partitur	+  Nuovo spartito	+  Nova partitura
+Nueva partitura	New score	Nouvelle partition	Neue Partitur	Nuovo spartito	Nova partitura
+Nueva parte	New part	Nouvelle partie	Neue Stimme	Nuova parte	Nova parte
+Añadir parte	Add part	Ajouter une partie	Stimme hinzufügen	Aggiungi parte	Adicionar parte
++ Parte	+ Part	+ Partie	+ Stimme	+ Parte	+ Parte
++ Pentagrama	+ Staff	+ Portée	+ Notensystem	+ Pentagramma	+ Pauta
++ Silencio	+ Rest	+ Silence	+ Pause	+ Pausa	+ Pausa
+Importar MIDI (.mid) como partitura	Import MIDI (.mid) as score	Importer MIDI (.mid) comme partition	MIDI (.mid) als Partitur importieren	Importa MIDI (.mid) come spartito	Importar MIDI (.mid) como partitura
+Importar MusicXML (.musicxml, .xml, .mxl)	Import MusicXML (.musicxml, .xml, .mxl)	Importer MusicXML (.musicxml, .xml, .mxl)	MusicXML (.musicxml, .xml, .mxl) importieren	Importa MusicXML (.musicxml, .xml, .mxl)	Importar MusicXML (.musicxml, .xml, .mxl)
+Importar copia PENTARIO (.json)	Import PENTARIO backup (.json)	Importer une sauvegarde PENTARIO (.json)	PENTARIO-Sicherung (.json) importieren	Importa backup PENTARIO (.json)	Importar cópia PENTARIO (.json)
+Copia de seguridad de la biblioteca	Library backup	Sauvegarde de la bibliothèque	Bibliothekssicherung	Backup della libreria	Cópia de segurança da biblioteca
+Guardar toda la biblioteca (.zip)	Back up entire library (.zip)	Sauvegarder toute la bibliothèque (.zip)	Gesamte Bibliothek sichern (.zip)	Salva tutta la libreria (.zip)	Guardar toda a biblioteca (.zip)
+Recuperar biblioteca desde ZIP	Restore library from ZIP	Restaurer la bibliothèque depuis ZIP	Bibliothek aus ZIP wiederherstellen	Ripristina libreria da ZIP	Restaurar biblioteca a partir de ZIP
+La recuperacion crea copias nuevas y no sustituye tus partituras.	Restoring creates new copies without replacing your scores.	La restauration crée des copies sans remplacer vos partitions.	Die Wiederherstellung erstellt neue Kopien und ersetzt keine Partituren.	Il ripristino crea nuove copie senza sostituire gli spartiti.	A recuperação cria novas cópias sem substituir as partituras.
+Recientes	Recent	Récentes	Zuletzt verwendet	Recenti	Recentes
+Más recientes	Newest first	Plus récentes	Neueste zuerst	Più recenti	Mais recentes
+Por título	By title	Par titre	Nach Titel	Per titolo	Por título
+Más recientes  ▾	Newest first  ▾	Plus récentes  ▾	Neueste zuerst  ▾	Più recenti  ▾	Mais recentes  ▾
+Por título  ▾	By title  ▾	Par titre  ▾	Nach Titel  ▾	Per titolo  ▾	Por título  ▾
+Todavía no tienes partituras	No scores yet	Aucune partition pour le moment	Noch keine Partituren	Nessuno spartito	Ainda não há partituras
+Crea una y empieza a escribir con el piano táctil.	Create one and start composing on the touch piano.	Créez-en une et commencez avec le clavier tactile.	Erstelle eine und beginne am Bildschirmklavier.	Creane uno e inizia con il pianoforte virtuale.	Crie uma e comece no teclado tátil.
+⋮ Opciones	⋮ Options	⋮ Options	⋮ Optionen	⋮ Opzioni	⋮ Opções
+Exportar copia PENTARIO	Export PENTARIO copy	Exporter une copie PENTARIO	PENTARIO-Kopie exportieren	Esporta copia PENTARIO	Exportar cópia PENTARIO
+Exportar MIDI	Export MIDI	Exporter MIDI	MIDI exportieren	Esporta MIDI	Exportar MIDI
+Exportar MusicXML	Export MusicXML	Exporter MusicXML	MusicXML exportieren	Esporta MusicXML	Exportar MusicXML
+Exportar MusicXML comprimido (.mxl)	Export compressed MusicXML (.mxl)	Exporter MusicXML compressé (.mxl)	Komprimiertes MusicXML exportieren (.mxl)	Esporta MusicXML compresso (.mxl)	Exportar MusicXML comprimido (.mxl)
+Exportar MXL	Export MXL	Exporter MXL	MXL exportieren	Esporta MXL	Exportar MXL
+Exportar PDF	Export PDF	Exporter PDF	PDF exportieren	Esporta PDF	Exportar PDF
+Duplicar	Duplicate	Dupliquer	Duplizieren	Duplica	Duplicar
+Renombrar	Rename	Renommer	Umbenennen	Rinomina	Mudar nome
+Eliminar	Delete	Supprimer	Löschen	Elimina	Eliminar
+Eliminar partitura	Delete score	Supprimer la partition	Partitur löschen	Elimina spartito	Eliminar partitura
+Cancelar	Cancel	Annuler	Abbrechen	Annulla	Cancelar
+Cerrar	Close	Fermer	Schließen	Chiudi	Fechar
+Guardar	Save	Enregistrer	Speichern	Salva	Guardar
+Aceptar	OK	Valider	OK	Conferma	Aceitar
+Aplicar	Apply	Appliquer	Anwenden	Applica	Aplicar
+Crear	Create	Créer	Erstellen	Crea	Criar
+Importar	Import	Importer	Importieren	Importa	Importar
+Importar partitura	Import score	Importer la partition	Partitur importieren	Importa spartito	Importar partitura
+Libre · Sin anuncios · Funciona sin conexión	Free · Ad-free · Works offline	Libre · Sans publicité · Hors ligne	Frei · Werbefrei · Offline	Libero · Senza pubblicità · Offline	Livre · Sem anúncios · Offline
+Papel	Paper	Papier	Papier	Carta	Papel
+Carta	Letter	Lettre	Letter	Lettera	Carta
+Orientación	Orientation	Orientation	Ausrichtung	Orientamento	Orientação
+Vertical	Portrait	Portrait	Hochformat	Verticale	Vertical
+Horizontal	Landscape	Paysage	Querformat	Orizzontale	Horizontal
+Tamaño del pentagrama	Staff size	Taille de la portée	Notensystemgröße	Dimensione pentagramma	Tamanho da pauta
+Incluir título	Include title	Inclure le titre	Titel einfügen	Includi titolo	Incluir título
+Incluir compositor	Include composer	Inclure le compositeur	Komponist einfügen	Includi compositore	Incluir compositor
+Partes incluidas	Included parts	Parties incluses	Enthaltene Stimmen	Parti incluse	Partes incluídas
+Nueva página antes del compás (opcional)	Page break before measure (optional)	Nouvelle page avant la mesure (facultatif)	Seitenumbruch vor Takt (optional)	Nuova pagina prima della battuta (facoltativo)	Nova página antes do compasso (opcional)
+Ej.: 5, 13	E.g.: 5, 13	Ex. : 5, 13	Z. B.: 5, 13	Es.: 5, 13	Ex.: 5, 13
+Vista previa / Imprimir	Preview / Print	Aperçu / Imprimer	Vorschau / Drucken	Anteprima / Stampa	Pré-visualizar / Imprimir
+Guardar PDF	Save PDF	Enregistrer PDF	PDF speichern	Salva PDF	Guardar PDF
+Exportar partitura a PDF	Export score to PDF	Exporter la partition en PDF	Partitur als PDF exportieren	Esporta spartito in PDF	Exportar partitura para PDF
+PDF vectorial; no se modifica la partitura original.	Vector PDF; the original score is unchanged.	PDF vectoriel ; la partition originale reste inchangée.	Vektor-PDF; die Originalpartitur bleibt unverändert.	PDF vettoriale; lo spartito originale resta invariato.	PDF vetorial; a partitura original não é alterada.
+La vista previa se abre con el sistema de impresión de Android. También permite guardar un PDF.	The preview opens in Android printing. You can also save a PDF.	L'aperçu utilise l'impression Android. Vous pouvez aussi enregistrer un PDF.	Die Vorschau öffnet Android-Drucken. Du kannst auch ein PDF speichern.	L'anteprima si apre con la stampa Android. Puoi anche salvare un PDF.	A pré-visualização abre a impressão do Android. Também pode guardar um PDF.
+Vista previa del MIDI	MIDI preview	Aperçu MIDI	MIDI-Vorschau	Anteprima MIDI	Pré-visualização MIDI
+Vista previa del MusicXML	MusicXML preview	Aperçu MusicXML	MusicXML-Vorschau	Anteprima MusicXML	Pré-visualização MusicXML
+Título de la nueva partitura	New score title	Titre de la nouvelle partition	Titel der neuen Partitur	Titolo nuovo spartito	Título da nova partitura
+Título	Title	Titre	Titel	Titolo	Título
+Título (opcional)	Title (optional)	Titre (facultatif)	Titel (optional)	Titolo (facoltativo)	Título (opcional)
+Cuantización de ritmo	Rhythm quantization	Quantification rythmique	Rhythmusquantisierung	Quantizzazione ritmica	Quantização rítmica
+Auto detecta ritmos binarios y tresillos. Las notas demasiado largas se escriben ligadas.	Auto detects straight rhythms and triplets. Long notes are tied.	Auto détecte les rythmes binaires et triolets. Les notes longues sont liées.	Auto erkennt gerade Rhythmen und Triolen. Lange Noten werden gebunden.	Auto rileva ritmi binari e terzine. Le note lunghe vengono legate.	Auto deteta ritmos binários e tercinas. Notas longas ficam ligadas.
+Advertencias de conversión	Conversion warnings	Avertissements de conversion	Konvertierungswarnungen	Avvisi di conversione	Avisos de conversão
+Elementos no conservados o ajustados:	Items omitted or changed:	Éléments omis ou modifiés :	Ausgelassene oder angepasste Elemente:	Elementi omessi o modificati:	Elementos omitidos ou alterados:
+Se crea un documento independiente. El MIDI original no se modifica.	Creates an independent score. The original MIDI is unchanged.	Crée une partition séparée. Le MIDI original reste inchangé.	Erstellt eine eigene Partitur. Das Original-MIDI bleibt unverändert.	Crea uno spartito indipendente. Il MIDI originale resta invariato.	Cria uma partitura separada. O MIDI original não muda.
+Se importará como una partitura nueva. No se modificarán otras partituras.	Imports as a new score. Other scores are unchanged.	Importée comme nouvelle partition. Les autres restent inchangées.	Wird als neue Partitur importiert. Andere bleiben unverändert.	Viene importato come nuovo spartito. Gli altri non cambiano.	Importada como nova partitura. As outras não mudam.
+Renombrar partitura	Rename score	Renommer la partition	Partitur umbenennen	Rinomina spartito	Mudar nome da partitura
+Renombrar parte	Rename part	Renommer la partie	Stimme umbenennen	Rinomina parte	Mudar nome da parte
+Instrumento (opcional)	Instrument (optional)	Instrument (facultatif)	Instrument (optional)	Strumento (facoltativo)	Instrumento (opcional)
+Sin instrumento	No instrument	Aucun instrument	Kein Instrument	Nessuno strumento	Sem instrumento
+Tonalidad	Key	Tonalité	Tonart	Tonalità	Tonalidade
+Clave	Clef	Clé	Schlüssel	Chiave	Clave
+Clave inicial	Initial clef	Clé initiale	Anfangsschlüssel	Chiave iniziale	Clave inicial
+Compás completo	Complete measure	Mesure complète	Vollständiger Takt	Battuta completa	Compasso completo
+Pulsos	Beats	Temps	Zählzeiten	Pulsazioni	Tempos
+Figura / compás	Beat unit	Unité de temps	Notenwert	Unità di battuta	Figura / compasso
+Tempo (BPM)	Tempo (BPM)	Tempo (BPM)	Tempo (BPM)	Tempo (BPM)	Andamento (BPM)
+Negras por minuto (20–400)	Quarter notes per minute (20–400)	Noires par minute (20–400)	Viertelnoten pro Minute (20–400)	Semiminime al minuto (20–400)	Semínimas por minuto (20–400)
+BPM (20–400)	BPM (20–400)	BPM (20–400)	BPM (20–400)	BPM (20–400)	BPM (20–400)
+Guardar toda la biblioteca (.zip)	Back up entire library (.zip)	Sauvegarder toute la bibliothèque (.zip)	Gesamte Bibliothek sichern (.zip)	Salva tutta la libreria (.zip)	Guardar toda a biblioteca (.zip)
+Nueva página antes del compás (opcional)	Page break before measure (optional)	Nouvelle page avant la mesure (facultatif)	Seitenumbruch vor Takt (optional)	Nuova pagina prima della battuta (facoltativo)	Nova página antes do compasso (opcional)
+PENTAGRAMAS	STAVES	PORTÉES	NOTENSYSTEME	PENTAGRAMMI	PAUTAS
+PARTES	PARTS	PARTIES	STIMMEN	PARTI	PARTES
+PIANO	PIANO	PIANO	KLAVIER	PIANOFORTE	PIANO
+‹ Volver	‹ Back	‹ Retour	‹ Zurück	‹ Indietro	‹ Voltar
+Guardar local	Saved locally	Enregistré localement	Lokal gespeichert	Salvato localmente	Guardado localmente
+Guardado local	Saved locally	Enregistré localement	Lokal gespeichert	Salvato localmente	Guardado localmente
+Guardando…	Saving…	Enregistrement…	Speichert…	Salvataggio…	A guardar…
+▴ Acciones	▴ Actions	▴ Actions	▴ Aktionen	▴ Azioni	▴ Ações
+▾ Acciones	▾ Actions	▾ Actions	▾ Aktionen	▾ Azioni	▾ Ações
+▴ Partes / voces	▴ Parts / voices	▴ Parties / voix	▴ Stimmen	▴ Parti / voci	▴ Partes / vozes
+▾ Partes / voces	▾ Parts / voices	▾ Parties / voix	▾ Stimmen	▾ Parti / voci	▾ Partes / vozes
+▴ Vista	▴ View	▴ Affichage	▴ Ansicht	▴ Vista	▴ Vista
+▾ Vista	▾ View	▾ Affichage	▾ Ansicht	▾ Vista	▾ Vista
+Vista	View	Affichage	Ansicht	Vista	Vista
+Transponer	Transpose	Transposer	Transponieren	Trasponi	Transpor
+Transponer selección	Transpose selection	Transposer la sélection	Auswahl transponieren	Trasponi selezione	Transpor seleção
+Cambiar armadura	Change key signature	Changer l'armure	Vorzeichen ändern	Cambia armatura	Alterar armadura
+Cambiar solo la armadura	Change key signature only	Modifier uniquement l'armure	Nur Vorzeichen ändern	Cambia solo l'armatura	Alterar apenas a armadura
+Cambiar clave	Change clef	Changer de clé	Schlüssel ändern	Cambia chiave	Alterar clave
+Cambiar clave dentro de la obra	Change clef within score	Changer de clé en cours de partition	Schlüssel im Stück ändern	Cambia chiave nello spartito	Alterar clave na partitura
+Cambiar compás	Change time signature	Changer la mesure	Taktart ändern	Cambia tempo in battuta	Alterar compasso
+Cambiar tempo	Change tempo	Changer le tempo	Tempo ändern	Cambia tempo	Alterar andamento
+Cambiar tempo desde un compás	Change tempo from a measure	Changer le tempo depuis une mesure	Tempo ab Takt ändern	Cambia tempo da una battuta	Alterar andamento a partir de um compasso
+Anacrusa	Pickup measure	Anacrouse	Auftakt	Anacrusi	Anacruse
+Anacrusa…	Pickup…	Anacrouse…	Auftakt…	Anacrusi…	Anacruse…
+Compás desde…	Meter from…	Mesure à partir de…	Taktart ab…	Misura da…	Compasso a partir de…
+Clave desde…	Clef from…	Clé à partir de…	Schlüssel ab…	Chiave da…	Clave a partir de…
+Tempo desde…	Tempo from…	Tempo à partir de…	Tempo ab…	Tempo da…	Andamento a partir de…
+Ⅱ Pausa	Ⅱ Pause	Ⅱ Pause	Ⅱ Pause	Ⅱ Pausa	Ⅱ Pausa
+▶ Seguir	▶ Resume	▶ Reprendre	▶ Weiter	▶ Riprendi	▶ Continuar
+▶ Reproducir	▶ Play	▶ Jouer	▶ Abspielen	▶ Riproduci	▶ Reproduzir
+■ Detener	■ Stop	■ Arrêter	■ Stopp	■ Ferma	■ Parar
+♩ Metrónomo	♩ Metronome	♩ Métronome	♩ Metronom	♩ Metronomo	♩ Metrónomo
+Bucle de ensayo	Practice loop	Boucle de répétition	Übungsschleife	Ciclo di prova	Ciclo de ensaio
+Ajustar bucle	Set loop	Définir la boucle	Schleife einstellen	Imposta ciclo	Definir ciclo
+Activar bucle	Enable loop	Activer la boucle	Schleife aktivieren	Attiva ciclo	Ativar ciclo
+Partes / voces	Parts / voices	Parties / voix	Stimmen	Parti / voci	Partes / vozes
+Parte actual	Current part	Partie active	Aktuelle Stimme	Parte corrente	Parte atual
+Voz 1 ↑	Voice 1 ↑	Voix 1 ↑	Stimme 1 ↑	Voce 1 ↑	Voz 1 ↑
+Voz 2 ↓	Voice 2 ↓	Voix 2 ↓	Stimme 2 ↓	Voce 2 ↓	Voz 2 ↓
+Quitar vacío	Remove empty	Supprimer vide	Leeres entfernen	Rimuovi vuoto	Remover vazio
+Nombre de la parte	Part name	Nom de la partie	Stimmenname	Nome della parte	Nome da parte
+Timbre de ${part.name}	Instrument for ${part.name}	Instrument pour ${part.name}	Instrument für ${part.name}	Strumento di ${part.name}	Instrumento de ${part.name}
+Timbre: ${selectedPart.instrument?.name ?: "Piano"}	Instrument: ${selectedPart.instrument?.name ?: "Piano"}	Instrument : ${selectedPart.instrument?.name ?: "Piano"}	Instrument: ${selectedPart.instrument?.name ?: "Piano"}	Strumento: ${selectedPart.instrument?.name ?: "Piano"}	Instrumento: ${selectedPart.instrument?.name ?: "Piano"}
+Instrumentos (desliza para ver más)	Instruments (scroll for more)	Instruments (défiler pour voir la suite)	Instrumente (scrollen für mehr)	Strumenti (scorri per altri)	Instrumentos (deslize para ver mais)
+Modo de sonido	Sound mode	Mode sonore	Klangmodus	Modalità audio	Modo de som
+Muestras	Samples	Échantillons	Samples	Campioni	Amostras
+Sintetizado	Synthesized	Synthétisé	Synthetisiert	Sintetizzato	Sintetizado
+▶ Escuchar timbre seleccionado	▶ Preview selected instrument	▶ Écouter l'instrument choisi	▶ Instrument anhören	▶ Ascolta strumento selezionato	▶ Ouvir instrumento selecionado
+Editar	Edit	Modifier	Bearbeiten	Modifica	Editar
+Escribir tocando	Touch to enter notes	Saisir par toucher	Noten durch Tippen eingeben	Inserimento con tocco	Inserir tocando
+Acorde	Chord	Accord	Akkord	Accordo	Acorde
+Insertar acorde	Insert chord	Insérer un accord	Akkord einfügen	Inserisci accordo	Inserir acorde
+Borrar acorde	Delete chord	Supprimer l'accord	Akkord löschen	Elimina accordo	Eliminar acorde
+Borrar seleccion	Delete selection	Supprimer la sélection	Auswahl löschen	Elimina selezione	Eliminar seleção
+Seleccionar varias	Select multiple	Sélection multiple	Mehrfachauswahl	Selezione multipla	Selecionar várias
+Rango (2 toques)	Range (2 taps)	Plage (2 touches)	Bereich (2 Tipps)	Intervallo (2 tocchi)	Intervalo (2 toques)
+Arrastrar notas	Drag notes	Glisser les notes	Noten ziehen	Trascina note	Arrastar notas
+Copiar	Copy	Copier	Kopieren	Copia	Copiar
+Cortar	Cut	Couper	Ausschneiden	Taglia	Cortar
+Pegar al final	Paste at end	Coller à la fin	Am Ende einfügen	Incolla alla fine	Colar no fim
+Pegar en hueco	Paste into gap	Coller dans l'espace	In Lücke einfügen	Incolla nello spazio	Colar no espaço
+Desplazar	Move	Déplacer	Verschieben	Sposta	Mover
+Aplicar duración	Apply duration	Appliquer la durée	Dauer anwenden	Applica durata	Aplicar duração
+Figura (4, 8, 16…)	Note value (4, 8, 16…)	Valeur (4, 8, 16…)	Notenwert (4, 8, 16…)	Figura (4, 8, 16…)	Figura (4, 8, 16…)
+Redonda	Whole note	Ronde	Ganze Note	Semibreve	Semibreve
+Blanca	Half note	Blanche	Halbe Note	Minima	Mínima
+Negra	Quarter note	Noire	Viertelnote	Semiminima	Semínima
+Corchea	Eighth note	Croche	Achtelnote	Croma	Colcheia
+Semicorchea	Sixteenth note	Double croche	Sechzehntelnote	Semicroma	Semicolcheia
+Fusa	Thirty-second note	Triple croche	Zweiunddreißigstelnote	Biscroma	Fusa
+Negra 3:2	Quarter triplet	Triolet de noires	Vierteltriole	Terzina di semiminime	Tercina de semínimas
+Corchea 3:2	Eighth triplet	Triolet de croches	Achteltriole	Terzina di crome	Tercina de colcheias
+Semicorchea 3:2	Sixteenth triplet	Triolet de doubles croches	Sechzehnteltriole	Terzina di semicrome	Tercina de semicolcheias
+3:2 Tresillo	3:2 Triplet	3:2 Triolet	3:2 Triole	3:2 Terzina	3:2 Tercina
+· Puntillo	· Dotted	· Pointé	· Punktiert	· Puntato	· Pontuado
+·· Doble	·· Double dot	·· Double point	·· Doppelpunkt	·· Doppio punto	·· Ponto duplo
+Volumen	Volume	Volume	Lautstärke	Volume	Volume
+Espaciado	Spacing	Espacement	Abstand	Spaziatura	Espaçamento
+Zoom	Zoom	Zoom	Zoom	Zoom	Zoom
+Articulación	Articulation	Articulation	Artikulation	Articolazione	Articulação
+Articulación y dinámica	Articulation and dynamics	Articulation et nuances	Artikulation und Dynamik	Articolazione e dinamica	Articulação e dinâmica
+Articulación · dinámica	Articulation · dynamics	Articulation · nuances	Artikulation · Dynamik	Articolazione · dinamica	Articulação · dinâmica
+Dinámica desde esta nota	Dynamics from this note	Nuance à partir de cette note	Dynamik ab dieser Note	Dinamica da questa nota	Dinâmica a partir desta nota
+Sin marca	No marking	Sans indication	Ohne Zeichen	Senza segno	Sem marca
+Solo el seleccionado	Selected only	Sélection seule	Nur Auswahl	Solo selezionato	Apenas selecionado
+Toda la partitura	Entire score	Toute la partition	Gesamte Partitur	Intero spartito	Toda a partitura
+Todos los pentagramas	All staves	Toutes les portées	Alle Notensysteme	Tutti i pentagrammi	Todas as pautas
+Aplicar a	Apply to	Appliquer à	Anwenden auf	Applica a	Aplicar a
+Aplicar transposición	Apply transposition	Appliquer la transposition	Transposition anwenden	Applica trasposizione	Aplicar transposição
+Semitonos	Semitones	Demi-tons	Halbtöne	Semitoni	Semitons
+Tonos	Tones	Tons	Ganztöne	Toni	Tons
+Cantidad	Amount	Quantité	Anzahl	Quantità	Quantidade
+Número	Number	Numéro	Nummer	Numero	Número
+Numerador	Numerator	Numérateur	Zähler	Numeratore	Numerador
+Denominador	Denominator	Dénominateur	Nenner	Denominatore	Denominador
+Desde	From	De	Von	Da	De
+Hasta	To	À	Bis	A	Até
+Desde compás	From measure	Depuis la mesure	Ab Takt	Da battuta	Desde o compasso
+Desde el compás	From measure	À partir de la mesure	Ab Takt	Dalla battuta	A partir do compasso
+Hasta compás	To measure	Jusqu'à la mesure	Bis Takt	Fino alla battuta	Até ao compasso
+Limpiar	Clear	Effacer	Löschen	Cancella	Limpar
+Rango de compases	Measure range	Plage de mesures	Taktbereich	Intervallo di battute	Intervalo de compassos
+Repeticiones y casillas	Repeats and endings	Reprises et fins	Wiederholungen und Volten	Ritornelli e finali	Repetições e finais
+Tramos existentes	Existing sections	Sections existantes	Vorhandene Abschnitte	Sezioni esistenti	Secções existentes
+Con casillas de 1.ª y 2.ª vez	With first/second endings	Avec 1re et 2e fois	Mit Volta 1 und 2	Con prima e seconda volta	Com primeira e segunda vez
+Eliminar repetición seleccionada	Remove selected repeat	Supprimer la reprise choisie	Gewählte Wiederholung entfernen	Elimina ripetizione selezionata	Remover repetição selecionada
+Previsualización (sin modificar)	Preview (no changes)	Aperçu (sans modification)	Vorschau (unverändert)	Anteprima (nessuna modifica)	Pré-visualização (sem alterações)
+Enarmonía	Enharmonic	Enharmonie	Enharmonisch	Enarmonia	Enarmonia
+↑ Subir	↑ Up	↑ Monter	↑ Höher	↑ Su	↑ Subir
+↓ Bajar	↓ Down	↓ Descendre	↓ Tiefer	↓ Giù	↓ Descer
+Buscar en instrucciones	Search instructions	Rechercher dans l'aide	Anleitung durchsuchen	Cerca nelle istruzioni	Pesquisar instruções
+No hay instrucciones que coincidan con la búsqueda.	No instructions match your search.	Aucun résultat dans les instructions.	Keine passenden Anleitungen gefunden.	Nessuna istruzione corrisponde alla ricerca.	Não há instruções correspondentes à pesquisa.
+PENTARIO · Sin anuncios · Sin conexión	PENTARIO · Ad-free · Offline	PENTARIO · Sans publicité · Hors ligne	PENTARIO · Werbefrei · Offline	PENTARIO · Senza pubblicità · Offline	PENTARIO · Sem anúncios · Offline
+Guía de uso sin conexión	Offline user guide	Guide d'utilisation hors ligne	Offline-Bedienungsanleitung	Guida offline	Guia offline
+Versión	Version	Version	Version	Versione	Versão
+Modo automático	Automatic	Automatique	Automatisch	Automatico	Automático
+Idioma	Language	Langue	Sprache	Lingua	Idioma
+Idioma de la aplicación	App language	Langue de l'application	App-Sprache	Lingua dell'app	Idioma da aplicação
+Comprobar actualizaciones	Check for updates	Rechercher des mises à jour	Auf Updates prüfen	Controlla aggiornamenti	Procurar atualizações
+Buscar actualizaciones	Check for updates	Rechercher des mises à jour	Nach Updates suchen	Controlla aggiornamenti	Procurar atualizações
+Actualizaciones	Updates	Mises à jour	Updates	Aggiornamenti	Atualizações
+Buscar al abrir la aplicación	Check when opening the app	Vérifier au démarrage	Beim App-Start prüfen	Controlla all'avvio	Verificar ao abrir a aplicação
+Nueva versión disponible	New version available	Nouvelle version disponible	Neue Version verfügbar	Nuova versione disponibile	Nova versão disponível
+Actualizar	Update	Mettre à jour	Aktualisieren	Aggiorna	Atualizar
+Más tarde	Later	Plus tard	Später	Più tardi	Mais tarde
+Sin actualizaciones disponibles	No updates available	Aucune mise à jour disponible	Keine Updates verfügbar	Nessun aggiornamento disponibile	Sem atualizações disponíveis
+Actualizaciones no configuradas	Update URL not configured	Adresse des mises à jour non configurée	Update-Adresse nicht konfiguriert	URL aggiornamenti non configurato	Endereço de atualizações não configurado
+No se pudo consultar la versión	Could not check the version	Impossible de vérifier la version	Version konnte nicht geprüft werden	Impossibile controllare la versione	Não foi possível verificar a versão
+La descarga se abrirá en el navegador.	The download will open in your browser.	Le téléchargement s'ouvrira dans votre navigateur.	Der Download wird im Browser geöffnet.	Il download si aprirà nel browser.	A transferência abre no navegador.
+El proyecto sigue funcionando sin conexión.	The app still works offline.	L'application reste utilisable hors ligne.	Die App funktioniert weiterhin offline.	L'app continua a funzionare offline.	A aplicação continua a funcionar offline.
+Sin sincronización de partituras	No score synchronization	Aucune synchronisation de partitions	Keine Partitur-Synchronisierung	Sem sincronizzazione spartiti	Sem sincronização de partituras
+ · sin eventos	 · no events	 · aucun événement	 · keine Ereignisse	 · nessun evento	 · sem eventos
++ Oct	+ Oct	+ Oct	+ Okt	+ Ott	+ Oit
+− Oct	− Oct	− Oct	− Okt	− Ott	− Oit
+Ajustar armaduras	Adjust key signatures	Ajuster les armures	Tonarten anpassen	Regola armature	Ajustar armaduras
+Cambiar el compás no desplaza ni elimina notas. Si alguna sobrepasa el nuevo límite, se rechazará la operación.	Changing the meter does not move or delete notes. The action fails if notes exceed the new measure.	Modifier la mesure ne déplace ni supprime les notes. L'opération sera refusée si une note dépasse la limite.	Die Taktartänderung verschiebt oder löscht keine Noten. Bei Überschreitung wird die Aktion abgebrochen.	Cambiare il tempo della battuta non sposta o elimina note. L'operazione fallisce se supera il nuovo limite.	Alterar o compasso não move nem apaga notas. A operação será rejeitada se exceder o novo limite.
+Ejemplo: 1/4 = una negra; 3/8 = tres corcheas. 	Example: 1/4 = one quarter; 3/8 = three eighths. 	Exemple : 1/4 = une noire ; 3/8 = trois croches. 	Beispiel: 1/4 = Viertelnote; 3/8 = drei Achtelnoten. 	Esempio: 1/4 = una semiminima; 3/8 = tre crome. 	Exemplo: 1/4 = uma semínima; 3/8 = três colcheias. 
+El primer compás es más corto	The first measure is shorter	La première mesure est plus courte	Der erste Takt ist kürzer	La prima battuta è più breve	O primeiro compasso é mais curto
+Elige el timbre de esta parte. No cambia notas, 	Choose this part's sound. Notes are not changed, 	Choisissez le son de cette partie. Les notes ne changent pas, 	Instrument wählen. Noten bleiben unverändert, 	Scegli il suono della parte. Le note non cambiano, 	Escolha o timbre da parte. As notas não mudam, 
+Eliminar elementos vacíos	Remove empty items	Supprimer les éléments vides	Leere Elemente entfernen	Elimina elementi vuoti	Remover elementos vazios
+La 1.ª vez empieza en el compás	First ending begins at measure	La première fin commence à la mesure	Volta 1 beginnt bei Takt	La prima volta inizia alla battuta	A primeira vez começa no compasso
+La 2.ª vez comienza inmediatamente después de :|. Las dos casillas son consecutivas.	The second ending starts right after :|. Both endings are consecutive.	La deuxième fin commence après :|. Les deux fins se suivent.	Volta 2 beginnt direkt nach :|. Beide Volten folgen aufeinander.	La seconda volta inizia dopo :|. Le due volte sono consecutive.	A segunda vez começa depois de :|. As duas saídas são consecutivas.
+La 2.ª vez termina en el compás	Second ending ends at measure	La deuxième fin se termine à la mesure	Volta 2 endet bei Takt	La seconda volta termina alla battuta	A segunda vez termina no compasso
+La clave cambia en ese pentagrama a partir del compás indicado. Conserva todas las alturas escritas y de concierto.	The clef changes on that staff from the given measure. Written and sounding pitches stay the same.	La clé change sur cette portée à la mesure indiquée. Les hauteurs écrites et réelles restent inchangées.	Der Schlüssel ändert sich ab dem angegebenen Takt. Notierte und klingende Höhen bleiben gleich.	La chiave cambia dal punto indicato. Le altezze scritte e reali non cambiano.	A clave muda a partir do compasso indicado. As alturas escritas e sonoras mantêm-se.
+La dinámica se mantiene en esta voz hasta la siguiente marca.	Dynamics stay active in this voice until the next marking.	La nuance reste active dans cette voix jusqu'au prochain signe.	Die Dynamik gilt bis zur nächsten Markierung in dieser Stimme.	La dinamica resta attiva fino al segno successivo nella voce.	A dinâmica mantém-se nesta voz até à marca seguinte.
+Las notas conservan sus alturas escritas y sonoras. No se transponen.	Notes retain their written and sounding pitches. They are not transposed.	Les notes conservent leurs hauteurs écrites et réelles. Aucune transposition.	Notierte und klingende Tonhöhen bleiben erhalten. Keine Transposition.	Le note mantengono le altezze scritte e reali. Nessuna trasposizione.	As notas mantêm alturas escritas e sonoras. Não são transpostas.
+Marca |: al inicio y :| al final. Se interpreta dos veces.	Mark |: at the start and :| at the end. Played twice.	Marquez |: au début et :| à la fin. Joué deux fois.	|: am Anfang und :| am Ende markieren. Zweimal gespielt.	Metti |: all'inizio e :| alla fine. Si suona due volte.	Marque |: no início e :| no fim. Toca-se duas vezes.
+Mixto 1/12	Mixed 1/12	Mixte 1/12	Gemischt 1/12	Misto 1/12	Misto 1/12
+No borra ni mueve notas: si el primer compás tiene demasiada duración, 	Notes are not moved or deleted: if the first measure is too long, 	Les notes ne sont ni déplacées ni effacées : si la première mesure est trop longue, 	Noten werden nicht verschoben oder gelöscht: ist der erste Takt zu lang, 	Le note non vengono spostate o eliminate: se la prima battuta è troppo lunga, 	As notas não são movidas ou apagadas: se o primeiro compasso for longo demais, 
+Reproduce estos compases de manera continua, incluyendo las repeticiones que contienen. 	Plays these measures continuously, including their repeat markings. 	Joue ces mesures en boucle, répétitions comprises. 	Spielt diese Takte fortlaufend, einschließlich Wiederholungszeichen. 	Reproduce queste battute in ciclo, incluse le ripetizioni. 	Reproduz estes compassos continuamente, incluindo repetições. 
+Solo cambian las alturas de las notas del ámbito elegido. 	Only the selected notes' pitches are changed. 	Seules les hauteurs des notes choisies changent. 	Nur die Tonhöhen der ausgewählten Noten ändern sich. 	Cambiano solo le altezze delle note selezionate. 	Só mudam as alturas das notas escolhidas. 
+También con dos dedos sobre el pentagrama	Also with two fingers on the staff	Aussi avec deux doigts sur la portée	Auch mit zwei Fingern am Notensystem	Anche con due dita sul pentagramma	Também com dois dedos na pauta
+Vaciar copia	Clear copy	Vider la copie	Kopie leeren	Svuota copia	Esvaziar cópia
+Compás	Measure	Mesure	Takt	Battuta	Compasso
+Timbre de	Instrument of	Instrument de	Instrument von	Strumento di	Instrumento de
+▶ Desde	▶ From	▶ Depuis	▶ Ab	▶ Da	▶ A partir de
+Piano	Piano	Piano	Klavier	Pianoforte	Piano
+Campanas	Bells	Cloches	Glocken	Campane	Sinos
+Órgano	Organ	Orgue	Orgel	Organo	Órgão
+Guitarra	Guitar	Guitare	Gitarre	Chitarra	Guitarra
+Bajo	Bass	Basse	Bass	Basso	Baixo
+Violín	Violin	Violon	Violine	Violino	Violino
+Violonchelo	Cello	Violoncelle	Cello	Violoncello	Violoncelo
+Trompeta	Trumpet	Trompette	Trompete	Tromba	Trompete
+Trombón	Trombone	Trombone	Posaune	Trombone	Trombone
+Saxofón	Saxophone	Saxophone	Saxofon	Sassofono	Saxofone
+Clarinete	Clarinet	Clarinette	Klarinette	Clarinetto	Clarinete
+Flauta	Flute	Flûte	Flöte	Flauto	Flauta
+Sintetizador	Synthesizer	Synthétiseur	Synthesizer	Sintetizzatore	Sintetizador
+Percusión sintetizada	Synth percussion	Percussion synthétique	Synthesizer-Schlagzeug	Percussioni sintetizzate	Percussão sintetizada
+Piano por defecto	Default piano	Piano par défaut	Standardklavier	Piano predefinito	Piano predefinido
+Piano por defecto (igual que Piano)	Default piano (same as Piano)	Piano par défaut (identique à Piano)	Standardklavier (wie Klavier)	Piano predefinito (come Pianoforte)	Piano predefinido (igual a Piano)
+Timbre:	Instrument:	Instrument :	Instrument:	Strumento:	Instrumento:
+☰ Cerrar	☰ Close	☰ Fermer	☰ Schließen	☰ Chiudi	☰ Fechar
+☰ Herramientas	☰ Tools	☰ Outils	☰ Werkzeuge	☰ Strumenti	☰ Ferramentas
+HERRAMIENTAS	TOOLS	OUTILS	WERKZEUGE	STRUMENTI	FERRAMENTAS
+REPRODUCCIÓN	PLAYBACK	LECTURE	WIEDERGABE	RIPRODUZIONE	REPRODUÇÃO
+PIANO · 88 teclas	PIANO · 88 keys	PIANO · 88 touches	KLAVIER · 88 Tasten	PIANOFORTE · 88 tasti	PIANO · 88 teclas
+Centrar Do4	Center C4	Centrer Do4	C4 zentrieren	Centra Do4	Centrar Dó4
+Editar nota	Edit note	Modifier la note	Note bearbeiten	Modifica nota	Editar nota
+▴ Editar nota	▴ Edit note	▴ Modifier la note	▴ Note bearbeiten	▴ Modifica nota	▴ Editar nota
+▾ Editar nota	▾ Edit note	▾ Modifier la note	▾ Note bearbeiten	▾ Modifica nota	▾ Editar nota
+Mostrar	Show	Afficher	Anzeigen	Mostra	Mostrar
+Ocultar	Hide	Masquer	Ausblenden	Nascondi	Ocultar
+Escribir al final	Write at end	Écrire à la fin	Am Ende schreiben	Scrivi alla fine	Escrever no fim
+Toca una tecla del piano para sustituir la altura seleccionada. Al arrastrarla, escucharás cada semitono.	Tap a piano key to replace the selected pitch. Drag the note to hear each semitone.	Touchez une touche du piano pour remplacer la hauteur sélectionnée. Faites glisser la note pour entendre chaque demi-ton.	Tippe auf eine Klaviertaste, um die Tonhöhe der ausgewählten Note zu ersetzen. Ziehe die Note, um jeden Halbton zu hören.	Tocca un tasto del pianoforte per sostituire l’altezza selezionata. Trascina la nota per ascoltare ogni semitono.	Toque numa tecla do piano para substituir a altura da nota selecionada. Arraste a nota para ouvir cada semitom.

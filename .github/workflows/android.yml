@@ -1,0 +1,80 @@
+name: Android debug
+
+# La compilacion se ejecuta SOLO al pulsar Run workflow en GitHub Actions.
+# Evita consumir minutos en cada subida del proyecto.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Si se realizan varias subidas seguidas, solo continuara la mas reciente.
+concurrency:
+  group: pentario-android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout sources
+        uses: actions/checkout@v4
+
+      - name: Configure JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install official Gradle Wrapper (verified SHA-256)
+        run: bash scripts/prepare-wrapper.sh
+
+      - name: Configure Gradle and validate official Wrapper
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Configure Android SDK
+        uses: android-actions/setup-android@v4
+
+      - name: Install Android platform
+        run: sdkmanager 'platforms;android-36' 'build-tools;35.0.0'
+
+      # Works with the standard source workflow. The Gradle preBuild guard below
+      # covers external ZIP-based GitHub Actions workflows as well.
+      # Cached verified PCM avoids repeating the 104-sample render and Ubuntu package downloads.
+      # An uncached first run still needs the official MIT source from Ubuntu Universe.
+      - name: Restore MIT sample cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            app/src/main/assets/soundbank/pentario-samples-v1.psb
+            app/src/main/assets/soundbank/GENERATED_FROM.txt
+          key: pentario-fluidr3mono-v1-${{ hashFiles('scripts/generate-sampled-bank.py', 'scripts/prepare-mit-samples.sh') }}
+
+      - name: Prepare offline MIT audio samples
+        run: |
+          bash scripts/prepare-mit-samples.sh
+          PENTARIO_EXPECT_BANK=1 bash scripts/verify-project.sh
+
+      - name: Tests and debug APK
+        run: bash gradlew --no-daemon --stacktrace :core-score:test :app:testDebugUnitTest :app:assembleDebug
+
+      - name: Upload debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PENTARIO-v1.1.7-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload test reports if build fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PENTARIO-v1.1.7-reports
+          path: |
+            **/build/reports/**
+            **/build/test-results/**
+          if-no-files-found: ignore
+          retention-days: 14
